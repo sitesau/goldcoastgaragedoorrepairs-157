@@ -1,0 +1,22 @@
+{
+  "wheel_id": 983,
+  "structure": "umbrella",
+  "slug": "goldcoastgaragedoorrepairs-157",
+  "project": "garage-door-repairs-gold-coast-cost-guide-55baf37948229cfba2784",
+  "parent_t1_ref": "goldcoastgaragedoorrepairs-016",
+  "node_role": "buffer",
+  "money_target": "goldcoastgaragedoorrepairs.com.au",
+  "primary_kw": "garage door repairs gold coast cost guide",
+  "intended_url": "https://sites-e470-2.web.app/garage-door-repairs-gold-coast-cost-guide-55baf37948229cfba2784/",
+  "tier": "T2",
+  "writeback_nonce": "21370f59882ff05f",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/garage-door-repairs-gold-coast-goldcoastgaragedoorrepairs-016/",
+      "anchor": "garage door repairs gold coast explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
